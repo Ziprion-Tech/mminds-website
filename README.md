@@ -1,6 +1,6 @@
 # MMinds — Growth Engineering Website
 
-[![Deploy to Vercel](https://github.com/kushik12debnath-bit/mminds-website/actions/workflows/deploy.yml/badge.svg)](https://mminds-website.vercel.app)
+[![Deploy to Vercel](https://github.com/Ziprion-Tech/mminds-website/actions/workflows/deploy.yml/badge.svg)](https://mminds-website.vercel.app)
 
 **Live:** https://mminds-website.vercel.app — auto-deploys from `main` on every push.
 
