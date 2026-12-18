@@ -39,3 +39,10 @@ Sourced from GitHub + cdnjs — linked with `defer` in every page, all guarded s
 - Calendar: paste Cal.com/Calendly `<iframe>` into the dashed block in `contact.html`.
 - Forms are front-end validated with success/error states; wire `contactForm` to your API/Formspree in `main.js`.
 - Colors: Obsidian `#060a14`, Electric Blue `#3b82f6`, Cyber Indigo `#6366f1`, Emerald `#10b981`.
+
+---
+
+## Credits
+
+**Developed by [Ziprion](https://ziprion.com)** — Kolkata, India  
+📩 support@ziprion.com · 🌐 [ziprion.com](https://ziprion.com)
